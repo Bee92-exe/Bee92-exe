@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='utf-8'?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="1200" height="360" shape-rendering="crispEdges">
-<!-- Seven Days: thursday, Dhaka 2026-12-31 15:38, day (sunrise 06:30, sunset 17:45), weather 24C clear, github offline --><defs><radialGradient id="lampglow"><stop offset="0%" stop-color="#ffd95e" stop-opacity="0.5" /><stop offset="100%" stop-color="#ffd95e" stop-opacity="0" /></radialGradient></defs>
+<!-- Seven Days: thursday, Dhaka 2026-12-31 15:40, day (sunrise 06:41, sunset 17:22), weather 24C clear, github {'repos': 21, 'followers': 3} --><defs><radialGradient id="lampglow"><stop offset="0%" stop-color="#ffd95e" stop-opacity="0.5" /><stop offset="100%" stop-color="#ffd95e" stop-opacity="0" /></radialGradient></defs>
 <rect x="0" y="0" width="1200" height="264" fill="#e8dcc0" />
 <rect x="0" y="264" width="1200" height="72" fill="#8a5a3b" />
 <rect x="0" y="264" width="6" height="6" fill="#7a4f33" />
@@ -934,4 +934,4 @@
 <ellipse cx="600" cy="90" rx="340" ry="170" fill="url(#lampglow)" opacity="0.000" />
 <rect x="0" y="336" width="1200" height="24" fill="#12211d" />
 <text x="600" y="352" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="17" fill="#f7f1e6" text-anchor="middle">Thursday: the dream</text>
-<g><circle cx="228" cy="66" r="26" fill="#f7f1e6" stroke="#4a3320" stroke-width="6" /><line x1="228" y1="66" x2="243.1" y2="71.2" stroke="#12211d" stroke-width="4" /><line x1="228" y1="66" x2="213.1" y2="79.4" stroke="#c0392b" stroke-width="3" /></g></svg>
+<g><circle cx="228" cy="66" r="26" fill="#f7f1e6" stroke="#4a3320" stroke-width="6" /><line x1="228" y1="66" x2="243.0" y2="71.5" stroke="#12211d" stroke-width="4" /><line x1="228" y1="66" x2="210.7" y2="76.0" stroke="#c0392b" stroke-width="3" /></g></svg>
