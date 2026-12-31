@@ -19,49 +19,37 @@ The weather, clock and day/night in the scene are real. A small
 GitHub Action redraws it a few times a day. No JavaScript, just SVG
 and stubbornness.
 
-### Things I am building
+### If you only look at a few things
 
-🌾 **AgriSense** — an AI assistant and marketplace for farmers,
-because the people who feed us deserve good software too.
+Start with **AgriSense**. I grew up watching farmers guess, so I am
+building them an assistant in Bangla — crop disease, weather, voice,
+and a marketplace that does not cheat them.
+[App](https://github.com/Bee92-exe/AgriSense----An-Ai-Based-Smart-Farm-Assistant-Marketplace_Frontend) ·
+[Backend](https://github.com/Bee92-exe/AgriSense----An-Ai-Based-Smart-Farm-Assistant-Marketplace_Backend)
 
-💬 **BAL-Chat** — open-source anonymous chat. Grab it, make it
-yours, put your own name on it.
+Then **BAL-Chat**, because strangers sometimes need to talk without
+names. It is open source. Take it, break it, make it yours.
+[bal-chat](https://github.com/Bee92-exe/bal-chat)
 
-🩸 **RedConnect** — blood donors and recipients, connected faster.
+**Signal** reports civic hazards and cyber threats in one place.
+**RedConnect** tries to get blood to people faster. **what-if** is
+my little pixel space game with NASA data, made for fun and it shows.
+And **A Page on Me** is poems and travels — the part of me that is
+not code.
 
-📖 **A Page on Me** — my poems, my travels, my three worlds.
+FairBench is out there too, and two small merged fixes of mine live
+in [ai-engineering-from-scratch](https://github.com/rohitg00/ai-engineering-from-scratch).
+Small, but mine, in someone else's house.
 
-### The rest of me
+### My year, eaten by Pac-Man
 
-Poetry in three languages. Band music, old songs, a guitar I keep
-coming back to. Rural Bangladesh, river air, and a dream of teaching
-village kids to code for free one day.
-
-If you are building something honest, say hi. Cha is on me.
-
-### Pinned, my way
-
-GitHub pins what it pins. These are the ones I would hand you first:
-
-| | |
-|---|---|
-| 🌾 [**AgriSense**](https://github.com/Bee92-exe/AgriSense----An-Ai-Based-Smart-Farm-Assistant-Marketplace_Frontend) — Bangla-first AI for farmers: crop disease, weather, voice, and a marketplace. [Backend](https://github.com/Bee92-exe/AgriSense----An-Ai-Based-Smart-Farm-Assistant-Marketplace_Backend) | 💬 [**BAL-Chat**](https://github.com/Bee92-exe/bal-chat) — anonymous chat anyone can grab and customise. TypeScript, WebSocket, SQLite, MIT. |
-| 🚨 [**Signal**](https://github.com/Bee92-exe/Signal) — civic hazards and cyber threats, reported in one place. | 🩸 [**RedConnect**](https://github.com/Bee92-exe/redconnect-blood-community-platform) — blood donors and recipients, connected faster. |
-| 🛰️ [**what-if**](https://github.com/Bee92-exe/what-if) — a 2D pixel-art space mission game built with NASA data. | 📖 [**A Page on Me**](https://github.com/Bee92-exe/a-page-on-me) — poems, travels, three worlds. The non-code me. |
-
-Also out there: [FairBench](https://github.com/Bee92-exe/FairBench), fair scheduling for a shared university lab. And two merged fixes in
-[rohitg00/ai-engineering-from-scratch](https://github.com/rohitg00/ai-engineering-from-scratch) — small, but mine, in someone else's house.
-
-### Contributions, Pac-Man style
-
-<p align="center">
-  <picture>
+<picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Bee92-exe/Bee92-exe/output/pacman-contribution-graph-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Bee92-exe/Bee92-exe/output/pacman-contribution-graph.svg">
   <img alt="Pac-Man contribution graph" src="https://raw.githubusercontent.com/Bee92-exe/Bee92-exe/output/pacman-contribution-graph.svg">
 </picture>
-</p>
 
-Every dot is a day I showed up. Pac-Man eats them, the ghosts chase,
-the Action redraws it with real data. Some days are empty. He eats
-those too and keeps going — same plan here.
+That grid is my real year. The empty months are real too — exams,
+life, days I just did not show up. Pac-Man eats the good days, the
+ghosts chase him, and tomorrow the Action redraws it. Same plan
+here: keep going.
