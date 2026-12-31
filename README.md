@@ -55,7 +55,11 @@ Also out there: [FairBench](https://github.com/Bee92-exe/FairBench), fair schedu
 ### Contributions, Pac-Man style
 
 <p align="center">
-  <img src="pacman.svg" alt="Pac-Man eating my contribution graph, ghosts behind him" width="100%">
+  <picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Bee92-exe/Bee92-exe/output/pacman-contribution-graph-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Bee92-exe/Bee92-exe/output/pacman-contribution-graph.svg">
+  <img alt="Pac-Man contribution graph" src="https://raw.githubusercontent.com/Bee92-exe/Bee92-exe/output/pacman-contribution-graph.svg">
+</picture>
 </p>
 
 Every dot is a day I showed up. Pac-Man eats them, the ghosts chase,
