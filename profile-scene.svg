@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='utf-8'?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="1200" height="360" shape-rendering="crispEdges">
-<!-- Seven Days: thursday, Dhaka 2026-12-31 15:40, day (sunrise 06:41, sunset 17:22), weather 24C clear, github {'repos': 21, 'followers': 3} --><defs><radialGradient id="lampglow"><stop offset="0%" stop-color="#ffd95e" stop-opacity="0.5" /><stop offset="100%" stop-color="#ffd95e" stop-opacity="0" /></radialGradient></defs>
+<!-- Seven Days: thursday, Dhaka 2026-12-31 23:50, night (sunrise 06:41, sunset 17:22), weather 15C clear, github {'repos': 21, 'followers': 3} --><defs><radialGradient id="lampglow"><stop offset="0%" stop-color="#ffd95e" stop-opacity="0.5" /><stop offset="100%" stop-color="#ffd95e" stop-opacity="0" /></radialGradient></defs>
 <rect x="0" y="0" width="1200" height="264" fill="#e8dcc0" />
 <rect x="0" y="264" width="1200" height="72" fill="#8a5a3b" />
 <rect x="0" y="264" width="6" height="6" fill="#7a4f33" />
@@ -606,7 +606,7 @@
 <rect x="0" y="258" width="1200" height="6" fill="#c9b896" />
 <rect x="42" y="30" width="156" height="144" fill="#4a3320" />
 <rect x="48" y="36" width="144" height="132" fill="#8ec9e8" />
-<rect x="48" y="36" width="144" height="132" fill="#8ec9e8" />
+<rect x="48" y="36" width="144" height="132" fill="#0b1d33" />
 <rect x="114" y="36" width="12" height="144" fill="#4a3320" />
 <rect x="48" y="96" width="144" height="12" fill="#4a3320" />
 <rect x="42" y="168" width="156" height="18" fill="#4a3320" />
@@ -618,7 +618,7 @@
 <rect x="144" y="126" width="30" height="24" fill="#3d6335" />
 <rect x="1002" y="30" width="156" height="144" fill="#4a3320" />
 <rect x="1008" y="36" width="144" height="132" fill="#8ec9e8" />
-<rect x="1008" y="36" width="144" height="132" fill="#8ec9e8" />
+<rect x="1008" y="36" width="144" height="132" fill="#0b1d33" />
 <rect x="1074" y="36" width="12" height="144" fill="#4a3320" />
 <rect x="1008" y="96" width="144" height="12" fill="#4a3320" />
 <rect x="1002" y="168" width="156" height="18" fill="#4a3320" />
@@ -630,7 +630,7 @@
 <rect x="1104" y="126" width="30" height="24" fill="#3d6335" />
 <rect x="1026" y="180" width="120" height="42" fill="#12211d" />
 <rect x="1032" y="186" width="108" height="30" fill="#12211d" />
-<text x="1086" y="218" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="12" fill="#f7f1e6" text-anchor="middle">24C clear</text>
+<text x="1086" y="218" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="12" fill="#f7f1e6" text-anchor="middle">15C clear</text>
 <polygon points="240,18 276,18 258,40" fill="#c0392b"><animate attributeName="opacity" values="1;0.6;1" dur="1.6s" repeatCount="indefinite" /></polygon>
 <polygon points="288,18 324,18 306,40" fill="#e2b13c"><animate attributeName="opacity" values="1;0.6;1" dur="2.0s" repeatCount="indefinite" /></polygon>
 <polygon points="336,18 372,18 354,40" fill="#c0392b"><animate attributeName="opacity" values="1;0.6;1" dur="2.4000000000000004s" repeatCount="indefinite" /></polygon>
@@ -930,8 +930,8 @@
 <rect x="594" y="0" width="12" height="30" fill="#12211d" />
 <rect x="564" y="30" width="72" height="18" fill="#37505e" />
 <rect x="582" y="48" width="36" height="24" fill="#ffd95e" />
-<rect x="0" y="0" width="1200" height="336" fill="#0b1d33" opacity="0.000" />
-<ellipse cx="600" cy="90" rx="340" ry="170" fill="url(#lampglow)" opacity="0.000" />
+<rect x="0" y="0" width="1200" height="336" fill="#0b1d33" opacity="0.550" />
+<ellipse cx="600" cy="90" rx="340" ry="170" fill="url(#lampglow)" opacity="1.000" />
 <rect x="0" y="336" width="1200" height="24" fill="#12211d" />
 <text x="600" y="352" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="17" fill="#f7f1e6" text-anchor="middle">Thursday: the dream</text>
-<g><circle cx="228" cy="66" r="26" fill="#f7f1e6" stroke="#4a3320" stroke-width="6" /><line x1="228" y1="66" x2="243.0" y2="71.5" stroke="#12211d" stroke-width="4" /><line x1="228" y1="66" x2="210.7" y2="76.0" stroke="#c0392b" stroke-width="3" /></g></svg>
+<g><circle cx="228" cy="66" r="26" fill="#f7f1e6" stroke="#4a3320" stroke-width="6" /><line x1="228" y1="66" x2="226.6" y2="50.1" stroke="#12211d" stroke-width="4" /><line x1="228" y1="66" x2="210.7" y2="56.0" stroke="#c0392b" stroke-width="3" /></g></svg>
