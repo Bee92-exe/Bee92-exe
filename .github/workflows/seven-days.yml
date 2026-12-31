@@ -2,11 +2,10 @@ name: Seven Days profile scene
 
 # Regenerates profile-scene.svg for the current Dhaka weekday with live
 # weather, GitHub data, real clock and sunrise/sunset day-night state.
-# Cron is UTC; Dhaka is UTC+6, so these run at 00:05, 06:05, 12:05 and
-# 18:05 Dhaka time -- covering the day changeover and sunrise/sunset.
+# Hourly so wall clock, weather and day/night stay close to real Dhaka time.
 on:
   schedule:
-    - cron: "5 18,0,6,12 * * *"
+    - cron: "5 * * * *"
   workflow_dispatch:
 
 permissions:
@@ -32,7 +31,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add profile-scene.svg pacman.svg
+          git add profile-scene.svg
           if git diff --cached --quiet; then
             echo "No change"
           else
