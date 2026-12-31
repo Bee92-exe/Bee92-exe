@@ -38,3 +38,26 @@ coming back to. Rural Bangladesh, river air, and a dream of teaching
 village kids to code for free one day.
 
 If you are building something honest, say hi. Cha is on me.
+
+### Pinned, my way
+
+GitHub pins what it pins. These are the ones I would hand you first:
+
+| | |
+|---|---|
+| 🌾 [**AgriSense**](https://github.com/Bee92-exe/AgriSense----An-Ai-Based-Smart-Farm-Assistant-Marketplace_Frontend) — Bangla-first AI for farmers: crop disease, weather, voice, and a marketplace. [Backend](https://github.com/Bee92-exe/AgriSense----An-Ai-Based-Smart-Farm-Assistant-Marketplace_Backend) | 💬 [**BAL-Chat**](https://github.com/Bee92-exe/bal-chat) — anonymous chat anyone can grab and customise. TypeScript, WebSocket, SQLite, MIT. |
+| 🚨 [**Signal**](https://github.com/Bee92-exe/Signal) — civic hazards and cyber threats, reported in one place. | 🩸 [**RedConnect**](https://github.com/Bee92-exe/redconnect-blood-community-platform) — blood donors and recipients, connected faster. |
+| 🛰️ [**what-if**](https://github.com/Bee92-exe/what-if) — a 2D pixel-art space mission game built with NASA data. | 📖 [**A Page on Me**](https://github.com/Bee92-exe/a-page-on-me) — poems, travels, three worlds. The non-code me. |
+
+Also out there: [FairBench](https://github.com/Bee92-exe/FairBench), fair scheduling for a shared university lab. And two merged fixes in
+[rohitg00/ai-engineering-from-scratch](https://github.com/rohitg00/ai-engineering-from-scratch) — small, but mine, in someone else's house.
+
+### Contributions, Pac-Man style
+
+<p align="center">
+  <img src="pacman.svg" alt="Pac-Man eating my contribution graph, ghosts behind him" width="100%">
+</p>
+
+Every dot is a day I showed up. Pac-Man eats them, the ghosts chase,
+the Action redraws it with real data. Some days are empty. He eats
+those too and keeps going — same plan here.

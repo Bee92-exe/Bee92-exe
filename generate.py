@@ -204,6 +204,10 @@ def main():
         f"github {stats or 'offline'} "))
 
     tree.write(args.out, encoding="utf-8", xml_declaration=True)
+    try:
+        import pacman; pacman.build()
+    except Exception as e:
+        print(f"pacman skipped ({e})", file=sys.stderr)
     print(f"{day}: {'day' if is_day else 'night'}, weather={weather!r} "
           f"(replaced {replaced}), frozen {frozen} cycle animations, "
           f"clock={'set ' + now.strftime('%H:%M') if clock else 'n/a'}, "
