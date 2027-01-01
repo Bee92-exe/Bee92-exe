@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='utf-8'?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="1200" height="360" shape-rendering="crispEdges">
-<!-- Seven Days: friday, Dhaka 2027-01-01 19:42, night (sunrise 06:41, sunset 17:22), weather 17C clear, github {'repos': 21, 'followers': 3} --><defs><radialGradient id="lampglow"><stop offset="0%" stop-color="#ffd95e" stop-opacity="0.5" /><stop offset="100%" stop-color="#ffd95e" stop-opacity="0" /></radialGradient></defs>
+<!-- Seven Days: friday, Dhaka 2027-01-01 20:45, night (sunrise 06:41, sunset 17:22), weather 16C clear, github {'repos': 21, 'followers': 3} --><defs><radialGradient id="lampglow"><stop offset="0%" stop-color="#ffd95e" stop-opacity="0.5" /><stop offset="100%" stop-color="#ffd95e" stop-opacity="0" /></radialGradient></defs>
 <rect x="0" y="0" width="1200" height="270" fill="#0b1d33" />
 <g transform="translate(0.0 0.0)" opacity="1.000"><path d="M1024 24 A36 36 0 1 0 1024 96 A27 27 0 1 1 1024 24 Z" fill="#f7f1e6" /></g>
 <g transform="translate(0.0 140.0)" opacity="0.000"><circle cx="150" cy="60" r="30" fill="#ffd95e" /><circle cx="150" cy="60" r="21" fill="#ffe89a" /></g>
@@ -576,7 +576,7 @@
 <g><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.45;0.5;0.95;1" dur="7s" repeatCount="indefinite" /><rect x="600" y="120" width="230" height="30" fill="#f7f1e6" /><rect x="705" y="150" width="10" height="9" fill="#f7f1e6" /><text x="715" y="140" font-family="ui-monospace,monospace" font-size="13" fill="#12211d" text-anchor="middle">Guitar ta bajao, ami shunbo</text></g>
 <rect x="30" y="282" width="156" height="42" fill="#12211d" />
 <rect x="36" y="288" width="144" height="30" fill="#12211d" />
-<text x="90" y="314" font-family="ui-monospace,monospace" font-size="12" fill="#f7f1e6" text-anchor="middle">17C clear</text>
+<text x="90" y="314" font-family="ui-monospace,monospace" font-size="12" fill="#f7f1e6" text-anchor="middle">16C clear</text>
 <rect x="0" y="0" width="1200" height="336" fill="#0b1d33" opacity="0.550" />
 <ellipse cx="410" cy="280" rx="300" ry="150" fill="url(#lampglow)" opacity="0.900" />
 <rect x="0" y="336" width="1200" height="24" fill="#12211d" />
