@@ -1,9 +1,9 @@
 <?xml version='1.0' encoding='utf-8'?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="1200" height="360" shape-rendering="crispEdges">
-<!-- Seven Days: friday, Dhaka 2027-01-01 02:09, night (sunrise 06:41, sunset 17:22), weather 14C cloudy, github {'repos': 21, 'followers': 3} --><defs><radialGradient id="lampglow"><stop offset="0%" stop-color="#ffd95e" stop-opacity="0.5" /><stop offset="100%" stop-color="#ffd95e" stop-opacity="0" /></radialGradient></defs>
-<rect x="0" y="0" width="1200" height="270" fill="#0b1d33" />
-<g transform="translate(0.0 0.0)" opacity="1.000"><path d="M1024 24 A36 36 0 1 0 1024 96 A27 27 0 1 1 1024 24 Z" fill="#f7f1e6" /></g>
-<g transform="translate(0.0 140.0)" opacity="0.000"><circle cx="150" cy="60" r="30" fill="#ffd95e" /><circle cx="150" cy="60" r="21" fill="#ffe89a" /></g>
+<!-- Seven Days: friday, Dhaka 2027-01-01 07:50, day (sunrise 06:41, sunset 17:22), weather 14C clear, github {'repos': 21, 'followers': 3} --><defs><radialGradient id="lampglow"><stop offset="0%" stop-color="#ffd95e" stop-opacity="0.5" /><stop offset="100%" stop-color="#ffd95e" stop-opacity="0" /></radialGradient></defs>
+<rect x="0" y="0" width="1200" height="270" fill="#8ec9e8" />
+<g transform="translate(0.0 140.0)" opacity="0.000"><path d="M1024 24 A36 36 0 1 0 1024 96 A27 27 0 1 1 1024 24 Z" fill="#f7f1e6" /></g>
+<g transform="translate(0.0 0.0)" opacity="1.000"><circle cx="150" cy="60" r="30" fill="#ffd95e" /><circle cx="150" cy="60" r="21" fill="#ffe89a" /></g>
 <rect x="36" y="144" width="96" height="120" fill="#2b3540" />
 <rect x="54" y="156" width="18" height="18" fill="#ffd95e" />
 <rect x="90" y="156" width="18" height="18" fill="#ffd95e" />
@@ -49,10 +49,10 @@
 <rect x="0" y="264" width="1200" height="72" fill="#4a3320" />
 <rect x="0" y="264" width="1200" height="12" fill="#6b4a33" />
 <path d="M0 52 Q600 92 1200 52" stroke="#12211d" stroke-width="3" fill="none" />
-<rect x="300" y="40" width="5" height="5" fill="#f7f1e6" opacity="1.000" />
-<rect x="520" y="30" width="5" height="5" fill="#f7f1e6" opacity="1.000" />
-<rect x="760" y="44" width="5" height="5" fill="#f7f1e6" opacity="1.000" />
-<rect x="940" y="34" width="5" height="5" fill="#f7f1e6" opacity="1.000" />
+<rect x="300" y="40" width="5" height="5" fill="#f7f1e6" opacity="0.000" />
+<rect x="520" y="30" width="5" height="5" fill="#f7f1e6" opacity="0.000" />
+<rect x="760" y="44" width="5" height="5" fill="#f7f1e6" opacity="0.000" />
+<rect x="940" y="34" width="5" height="5" fill="#f7f1e6" opacity="0.000" />
 <g><animateTransform attributeName="transform" type="translate" values="0 0; 60 0; 0 0" dur="36s" repeatCount="indefinite" />
 <rect x="336" y="60" width="120" height="24" fill="#ffffff" />
 <rect x="372" y="48" width="60" height="12" fill="#ffffff" />
@@ -576,9 +576,9 @@
 <g><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.45;0.5;0.95;1" dur="7s" repeatCount="indefinite" /><rect x="600" y="120" width="230" height="30" fill="#f7f1e6" /><rect x="705" y="150" width="10" height="9" fill="#f7f1e6" /><text x="715" y="140" font-family="ui-monospace,monospace" font-size="13" fill="#12211d" text-anchor="middle">Guitar ta bajao, ami shunbo</text></g>
 <rect x="30" y="282" width="156" height="42" fill="#12211d" />
 <rect x="36" y="288" width="144" height="30" fill="#12211d" />
-<text x="90" y="314" font-family="ui-monospace,monospace" font-size="12" fill="#f7f1e6" text-anchor="middle">14C cloudy</text>
-<rect x="0" y="0" width="1200" height="336" fill="#0b1d33" opacity="0.550" />
-<ellipse cx="410" cy="280" rx="300" ry="150" fill="url(#lampglow)" opacity="0.900" />
+<text x="90" y="314" font-family="ui-monospace,monospace" font-size="12" fill="#f7f1e6" text-anchor="middle">14C clear</text>
+<rect x="0" y="0" width="1200" height="336" fill="#0b1d33" opacity="0.000" />
+<ellipse cx="410" cy="280" rx="300" ry="150" fill="url(#lampglow)" opacity="0.000" />
 <rect x="0" y="336" width="1200" height="24" fill="#12211d" />
 <text x="600" y="352" font-family="ui-monospace,monospace" font-size="17" fill="#f7f1e6" text-anchor="middle">Friday: rooftop</text>
 </svg>
